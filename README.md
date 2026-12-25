@@ -18,7 +18,7 @@
 data class Developer(
     val name: String = "Khaleel Gibran",
     val basedIn: String = "Bengaluru, Karnataka",
-    val experience: String = "4+ years",
+    val experience: String = "5+ years",
     val roles: List<String> = listOf(
         "Full Stack Developer",
         "Android Engineer",
@@ -50,14 +50,14 @@ Fully offline Android AI assistant. No internet, no cloud. Llama LLM and Whisper
 
 `Kotlin` `Jetpack Compose` `llama.cpp` `whisper.cpp` `JNI` `Room DB`
 
-🟡 Google Play — Closed Testing
+🟢 On Google Play
 
 </td>
 <td width="50%" valign="top">
 
 **[honestly.co.in](https://honestly.co.in)**
 
-QR-based AI review platform using OpenAI GPT-4 to generate authentic, unique-voiced Google reviews. Running live across multiple shops with zero customer friction.
+Customers scan a QR code, answer a few questions and get a review draft written from their own answers.
 
 `React` `Node.js` `OpenAI GPT-4` `Supabase`
 
